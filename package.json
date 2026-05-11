@@ -6,7 +6,9 @@
   "scripts": {
     "task1.1": "node src/tasks/event-loop/task1-order-prediction.js",
     "task1.2": "node src/tasks/event-loop/io-vs-cpu.js",
-    "task1.3": "node src/tasks/event-loop/blocking-server.js"
+    "task1.3": "node src/tasks/event-loop/blocking-server.js",
+    "task2.1:cjs": "node src/tasks/modules/demo.cjs",
+    "task2.1:esm": "node src/tasks/modules/demo.mjs"
   },
   "dependencies": {
     "fastify": "^4.26.2"
