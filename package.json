@@ -4,6 +4,7 @@
   "description": "Homework 6 - Event Loop and Backend Basics",
   "main": "index.js",
   "scripts": {
+    "start": "node src/tasks/fastify-basic/server.js",
     "task1.1": "node src/tasks/event-loop/task1-order-prediction.js",
     "task1.2": "node src/tasks/event-loop/io-vs-cpu.js",
     "task1.3": "node src/tasks/event-loop/blocking-server.js",
